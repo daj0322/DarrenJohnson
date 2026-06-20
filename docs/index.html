@@ -1,77 +1,52 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Darren Johnson, mechanical engineering student and UAV researcher at LSU.">
     <link rel="stylesheet" href="src/styles/home.css">
-    <title>Darren Johnson</title>
+    <title>Darren Johnson | Mechanical Engineering</title>
   </head>
   <body>
-    <header>
-      <div id="homeButton">
-        <a href="index.html" class="rocket-wrapper">
-          <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg" class="rocket-icon">
-
-            <!-- Rocket group (this moves on hover) -->
-            <g class="rocket-group">
-              <path class="rocket-body" d="M50 5 
-                      C40 25, 40 60, 50 80 
-                      C60 60, 60 25, 50 5 Z" />
-
-              <path class="fin" d="M40 60 
-                      C30 70, 30 85, 42 85 
-                      C42 75, 42 65, 40 60 Z" />
-
-              <path class="fin" d="M60 60 
-                      C70 70, 70 85, 58 85 
-                      C58 75, 58 65, 60 60 Z" />
-
-              <path class="flame" d="M45 85 
-                      C47 95, 53 95, 55 85 
-                      C52 90, 48 90, 45 85 Z" />
-            </g>
-
-            <!-- Smoke puffs (outside the rocket group so they stay in place) -->
-            <circle class="smoke smoke-left1" cx="49" cy="108" r="7" />
-            <circle class="smoke smoke-right1" cx="51" cy="108" r="7" />
-            <circle class="smoke smoke-left2" cx="49" cy="108" r="6.5" />
-            <circle class="smoke smoke-right2" cx="51" cy="108" r="6.5" />
-
-            <!-- Ground -->
-            <rect class="ground" x="10" y="110" width="80" height="5" />
-          </svg>
-        </a>
-      </div>
-      <div id="navigation">
-        <a id="projectsLink" href="projects.html">Projects</a>
-        <p>|</p>
-        <a id="experienceLink" href="experience.html">Experience</a>
-      </div>
+    <header class="site-header">
+      <a href="index.html" class="rocket-wrapper" aria-label="Back to home">
+        <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg" class="rocket-icon" aria-hidden="true">
+          <g class="rocket-group">
+            <path class="rocket-body" d="M50 5 C40 25 40 60 50 80 C60 60 60 25 50 5 Z" />
+            <path class="fin" d="M40 60 C30 70 30 85 42 85 C42 75 42 65 40 60 Z" />
+            <path class="fin" d="M60 60 C70 70 70 85 58 85 C58 75 58 65 60 60 Z" />
+            <path class="flame" d="M45 85 C47 95 53 95 55 85 C52 90 48 90 45 85 Z" />
+          </g>
+          <circle class="smoke smoke-left1" cx="49" cy="108" r="7" /><circle class="smoke smoke-right1" cx="51" cy="108" r="7" />
+          <circle class="smoke smoke-left2" cx="49" cy="108" r="6.5" /><circle class="smoke smoke-right2" cx="51" cy="108" r="6.5" />
+          <rect class="ground" x="10" y="110" width="80" height="5" />
+        </svg>
+      </a>
+      <nav aria-label="Primary navigation"><a class="active" href="index.html">Home</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a></nav>
     </header>
     <main>
-      <div id="welcome">
-          <h1>Welcome To My Portfolio!</h1>
-      </div>
-      <div id="intro">
-        <section>
-          <h1 id="name">Darren Johnson</h1>
-          <h2 id="occupany">Mechanical Engineering Student</h2>
-          <p>I am a current undergraduate student at Louisiana State University (LSU) where I am studying mechanical engineering. At LSU, I am currently working in the Stein Lab which is a sub lab of the iCORE lab. Design, control, and machine learning applied to UAVs is part of my current research.</p>
-        </section>
-        <figure id="headshot">
-          <img src="assets/images/headshot.jpg">
-        </figure>
-      </div>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Mechanical engineering · LSU</p>
+          <h1 id="hero-title">Darren Johnson</h1>
+          <p class="hero-text">Mechanical engineering student and undergraduate researcher focused on autonomous drone control and design.</p>
+          <div class="hero-actions"><a class="button button-primary" href="projects.html">Explore my work <span>→</span></a><a class="button button-quiet" href="#contact">Get in touch</a></div>
+        </div>
+        <div class="hero-image-wrap"><div class="orb orb-one"></div><div class="orb orb-two"></div><figure class="headshot"><img src="assets/images/headshot.jpg" alt="Darren Johnson"></figure></div>
+      </section>
+      <section class="focus-section" aria-labelledby="focus-title">
+        <div><h2 id="focus-title">What I’m up to.</h2></div>
+        <dl class="currently-list">
+          <div><dt>Studying</dt><dd>Mechanical Engineering at Louisiana State University</dd></div>
+          <div><dt>Researching</dt><dd>Autonomous drone control and design in LSU’s Stein Lab</dd></div>
+          <div><dt>Interested in</dt><dd>Autonomous flight systems and mechanical control systems</dd></div>
+        </dl>
+      </section>
+      <section class="quick-links" aria-label="Portfolio highlights">
+        <a href="projects.html"><span class="link-number">01</span><span><strong>Projects</strong><small>Research, design, and work in progress</small></span><b>↗</b></a>
+        <a href="experience.html"><span class="link-number">02</span><span><strong>Experience</strong><small>My engineering path so far</small></span><b>↗</b></a>
+      </section>
     </main>
-    <footer>
-      <div id="footer">
-        <h2>Contact Me</h2>
-        <a class="contactlinks" href="mailto:darrenjohnson.daj@outlook.com">darrenjohnson.daj@outlook.com</a>
-        <a class="contactlinks" href="tel:+15042390390">(504) 239-0390</a>
-        <a class="contactlinks" href="https://linkedin.com/in/daj-darrenjohnson" target="_blank" aria-label="LinkedIn">
-          <img src="assets/images/linkedinlogo.png" width="40px">
-        </a>
-      </div>
-    </footer>
+    <footer class="site-footer" id="contact"><p>© <span id="year">2026</span> Darren Johnson</p><div><a href="mailto:darrenjohnson.daj@outlook.com">Email</a><a href="tel:+15042390390">(504) 239-0390</a><a href="https://linkedin.com/in/daj-darrenjohnson" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
   </body>
 </html>
